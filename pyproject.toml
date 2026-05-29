@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Hollow-Knight-AI"
+version = "0.1.0"
+description = "An AI that is able to play Hollow Knight"
+requires-python = ">=3.13"
+readme = "README.md"
+
+dependencies = [
+
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.0.3"
+]
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[tool.pytest.ini_options]
+minversion = "9.0"
+testpaths = ["tests"]
+pythonpath = ["."]

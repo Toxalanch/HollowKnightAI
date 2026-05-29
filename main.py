@@ -1,1 +1,4 @@
-print("Hello, World")
+print("Hello, World!")
+
+def return_hello_world():
+    return "Hello, World!"
